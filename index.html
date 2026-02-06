@@ -1,0 +1,130 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>Love Card ❤️</title>
+
+<style>
+body {
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(to right, #ff758c, #ff7eb3);
+    font-family: Arial, sans-serif;
+    height: 100vh;
+    overflow: hidden;
+}
+
+/* Center card */
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+}
+
+/* Card design */
+.card {
+    background: white;
+    width: 420px;
+    padding: 40px;
+    text-align: center;
+    border-radius: 20px;
+    box-shadow: 0 0 20px rgba(0,0,0,0.2);
+    animation: fadeIn 2s ease-in-out;
+}
+
+/* Title animation */
+h1 {
+    color: #ff3366;
+    animation: bounce 2s infinite;
+}
+
+/* Message animation */
+p {
+    font-size: 18px;
+    opacity: 0;
+    animation: slideUp 1.5s forwards;
+}
+
+p:nth-child(2) { animation-delay: 1s; }
+p:nth-child(3) { animation-delay: 2s; }
+p:nth-child(4) { animation-delay: 3s; }
+
+/* Signature */
+.signature {
+    margin-top: 20px;
+    font-style: italic;
+    color: #444;
+    opacity: 0;
+    animation: fadeIn 2s forwards;
+    animation-delay: 4s;
+}
+
+/* Floating hearts */
+.heart {
+    position: absolute;
+    bottom: -20px;
+    font-size: 20px;
+    animation: floatUp 6s linear infinite;
+    color: white;
+}
+
+/* Animations */
+@keyframes fadeIn {
+    from {opacity: 0; transform: scale(0.8);}
+    to {opacity: 1; transform: scale(1);}
+}
+
+@keyframes bounce {
+    0%,20%,50%,80%,100% {transform: translateY(0);}
+    40% {transform: translateY(-15px);}
+    60% {transform: translateY(-8px);}
+}
+
+@keyframes slideUp {
+    from {opacity: 0; transform: translateY(30px);}
+    to {opacity: 1; transform: translateY(0);}
+}
+
+@keyframes floatUp {
+    from {
+        transform: translateY(0);
+        opacity: 1;
+    }
+    to {
+        transform: translateY(-700px);
+        opacity: 0;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- Floating hearts -->
+<div class="heart" style="left:10%; animation-delay:0s;">❤️</div>
+<div class="heart" style="left:25%; animation-delay:2s;">💖</div>
+<div class="heart" style="left:40%; animation-delay:4s;">💕</div>
+<div class="heart" style="left:60%; animation-delay:1s;">💗</div>
+<div class="heart" style="left:75%; animation-delay:3s;">💘</div>
+<div class="heart" style="left:90%; animation-delay:5s;">❤️</div>
+
+<div class="container">
+
+<div class="card">
+
+<h1>To My Love ❤️</h1>
+
+<p>You are my sunshine.</p>
+<p>You make my world beautiful.</p>
+<p>Every moment with you matters.</p>
+
+<div class="signature">
+    — Yours Forever 💕
+</div>
+
+</div>
+</div>
+
+</body>
+</html>
